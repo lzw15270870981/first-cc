@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(python pomodoro.py 2>&1 | Select-Object -First 20)",
+      "PowerShell(Start-Process python -ArgumentList \"pomodoro.py\")",
+      "PowerShell(Start-Process \"D:\\\\cursor\\\\first-cc\\\\bilibili-comment-monitor.html\")",
+      "PowerShell(python -c \"import requests; print\\('requests OK:', requests.__version__\\)\")",
+      "PowerShell(Start-Process python -ArgumentList \"D:\\\\cursor\\\\first-cc\\\\bilibili-comment-monitor.py\")",
+      "PowerShell(python D:\\\\cursor\\\\first-cc\\\\test_api.py)",
+      "PowerShell(python D:\\\\cursor\\\\first-cc\\\\test_api2.py)",
+      "PowerShell(python D:\\\\cursor\\\\first-cc\\\\test_api3.py)",
+      "PowerShell(python D:\\\\cursor\\\\first-cc\\\\test_debug.py)",
+      "PowerShell(python D:\\\\cursor\\\\first-cc\\\\test_debug2.py)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "PowerShell(python D:\\\\cursor\\\\first-cc\\\\test_debug3.py)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(python D:\\\\cursor\\\\first-cc\\\\test_bv.py)",
+      "PowerShell(python D:\\\\cursor\\\\first-cc\\\\test_type.py)",
+      "PowerShell(winget install *)",
+      "PowerShell(git *)",
+      "PowerShell(git config *)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\", \"User\"\\); cd D:\\\\cursor\\\\first-cc; git status)"
+    ]
+  }
+}
